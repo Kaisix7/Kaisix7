@@ -72,7 +72,9 @@ karina.show_tech_stack()
 
 <p align="left">
   <a href="https://www.linkedin.com/in/karina-b-a022311b1x"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:kabaeva551869@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+ <a href="mailto:contact@karinabaitenova.engineer">
+  <img src="https://img.shields.io/badge/Contact-800020?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact">
+</a>
   <a href="https://open.spotify.com/user/31fz4n64jnbazrezcoaxuvteo6wu?si=9X1lNAVUT9SiFtXwjLhWFQ&utm_source=copy-link"><img src="https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"></a>
 </p>
 
